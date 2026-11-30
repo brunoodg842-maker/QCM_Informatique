@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mon Compte - Site QCM</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        fieldset { border: 2px solid blue; padding: 20px; max-width: 400px; margin: 50px auto; }
+        .info-group { margin-bottom: 15px; font-size: 16px; }
+        .info-group strong { color: blue; }
+    </style>
+</head>
+<body>
+    <fieldset>
+        <legend><span style="color: blue;">Mon Profil</span></legend>
+        
+        <div class="info-group">
+            <p><strong>Nom :</strong> <span id="profilNom">-</span></p>
+        </div>
+        <div class="info-group">
+            <p><strong>Prénom :</strong> <span id="profilPrenom">-</span></p>
+        </div>
+        <div class="info-group">
+            <p><strong>Email :</strong> <span id="profilEmail">-</span></p>
+        </div>
+
+        <br>
+        <div style="text-align: right;">
+            <a href="qcm.html" style="background-color: blue; color: white; padding: 8px 15px; text-decoration: none; border-radius: 4px;">Retour au QCM</a>
+        </div>
+        <div class="info-group">
+    <p><strong>Mode de paiement :</strong> OPT</p>
+</div>
+<div class="info-group">
+    <p><strong>N° Compte/Téléphone OPT :</strong> <span id="profilOpt">-</span></p>
+</div>
+    </fieldset>
+
+    <script>
+        // Récupérer les données stockées lors de la connexion
+        const nom = sessionStorage.getItem("nom");
+        const prenom = sessionStorage.getItem("prenom");
+        // Si vous avez stocké l'email dans sessionStorage lors de la connexion, récupérez-le aussi, sinon on cherche dans localStorage
+        const email = sessionStorage.getItem("email");
+
+        // Afficher les données dans la page si elles existent
+        if (nom && prenom) {
+            document.getElementById("profilNom").textContent = nom;
+            document.getElementById("profilPrenom").textContent = prenom;
+            document.getElementById("profilEmail").textContent = email ? email : "Non disponible";
+        } else {
+            // Si l'utilisateur n'est pas connecté, on le renvoie vers la connexion
+            window.location.href = "connexion.html";
+        }
+    </script>
+</body>
+</html>

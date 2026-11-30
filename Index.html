@@ -1,0 +1,58 @@
+<!DOCTYPE html> 
+<html lang="fr"> 
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+        <title>Inscription - Site QCM</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+        <style>
+            fieldset {
+                border: 2px solid blue;
+                padding: 20px;
+            }
+        </style>
+     </head>
+    <body>
+    <fieldset>
+<legend><span style="color: blue;">Inscription</span></legend>
+
+<header>
+  <h1>Bienvenue sur notre plateforme</h1>  
+  <p>Vous pouvez vous inscrire via ce formulaire</p>
+</header>
+<main class="container"> 
+<br>
+<form id="formInscription" action="index.html" method="get">
+<label for="nom">Nom :</label> 
+<input type="text" name="monNom" id="nom" required />
+ <br><br>
+<label for="prenom">Prénom :</label> 
+<input type="text" name="monPrenom" id="prenom" required />
+ <br><br>
+<label for="email">Adresse email <span style="color: red;">*</span> :</label> 
+<input type="email" name="monEmail" id="email" value="" placeholder="saisir un email valable" required />
+ <br><br>
+<label for="mdp">Mot de passe <span style="color: red;">*</span> :</label> 
+<input type="password" name="mdp" id="mdp" required size="10" maxlength="8" />
+ <br><br>
+<label for="cmdp">Confirmation du Mot de passe <span style="color: red;">*</span> :</label> 
+<input type="password" name="cmdp" id="cmdp" required size="10" />
+ <br><br>
+<button type="submit">S'inscrire</button>
+<!-- Lien vers la page de connexion -->
+<p style="text-align: center; margin-top: 15px;">
+ <a href="connexion.html" style="color: blue; text-decoration: underline;">Se connecter</a>
+</p>
+<div id="messageStatut" style="margin-top: 15px; font-weight: bold;"></div>
+<div id="messageMotsDePasse" style="margin-top: 15px; font-weight: bold;"></div>
+<div id="messageemailIncorrect" style="margin-top: 15px; font-weight: bold;"></div>
+
+</form>
+</main>
+</fieldset>
+<footer>
+    <p>Site QCM-Informatique</p>
+</footer>
+</body>
+</html>

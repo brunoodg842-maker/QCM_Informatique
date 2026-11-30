@@ -1,0 +1,402 @@
+<!DOCTYPE html> 
+<html lang="fr"> 
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1,0"> 
+        <title>QCM-Informatique</title>
+        <link rel="stylesheet" href="style.css" />
+        <script src="script.js" defer></script>
+     </head>
+   
+        <fieldset>
+<body>
+    <nav style="margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center;">
+    <span id="bienvenue" style="font-weight: bold;">Bienvenue</span>
+    <div>
+        <a href="profil.html" style="margin-right: 15px; color: blue; text-decoration: underline;">Mon Compte</a>
+        <button id="btnDeconnexion" style="background-color: red; color: white; padding: 5px 10px; border: none; cursor: pointer; border-radius: 4px;">Se déconnecter</button>
+    </div>
+</nav>
+<header>
+  <h1>Evalution en QCM-Web static</h1>  
+  <p>Bienvenue</p>
+</header>
+<main class="container">
+    <h2>Question QCM</h2>
+    <form id="formQCM">
+        
+<div class="=Question">
+    <p><strong>1. Que signifie HTML ?</strong></p>
+    <label class="option"><input type="radio" name="q1" value="a" required>Hyper Text Markup Language</label>
+    <label class="option"><input type="radio" name="q1" value="b" required>HighText Machine Language</label>
+    <label class="option"><input type="radio" name="q1" value="c" required>Hyper Transfer Main Language</label>
+</div>
+    <div class="=Question">
+    <p><strong>2. Quel language permet de mettre en forme une page web ?</strong></p>
+    <label class="option"><input type="radio" name="q2" value="a" required>HTML</label>
+    <label class="option"><input type="radio" name="q2" value="b" required>CSS</label>
+    <label class="option"><input type="radio" name="q2" value="c" required>SQL</label>
+</div>
+    <div class="=Question">
+    <p><strong>3. Quelle est la caractéristique principale d'un site web purement statique ?</strong></p>
+    <label class="option"><input type="radio" name="q3" value="a"> Il interdit l'utilisation de JavaScript dans le navigateur</label>
+     <label class="option"><input type="radio" name="q3" value="b"> Les fichiers sont servis tels quels sans exécution de code côté serveur à chaque requête</label>
+    <label class="option"><input type="radio" name="q3" value="c"> Il stocke automatiquement les données de tous les visiteurs sur un serveur central</label>
+</div>
+<div class="=Question">
+    <p><strong>4. Sur un serveur Linux sensible à la casse, que se passe-t-il si un lien pointe vers Index.html alors que le fichier s'appelle index.html ?</strong></p>
+        <label class="option"><input type="radio" name="q4" value="a"> Le serveur renvoie une erreur 404 car le nom de fichier ne correspond pas</label>
+        <label class="option"><input type="radio" name="q4" value="b"> Le navigateur corrige automatiquement la majuscule avant l'envoi</label>
+        <label class="option"><input type="radio" name="q4" value="c"> Le fichier CSS est ignoré mais le HTML s'affiche</label>
+</div>
+    <div class="=Question">
+    <p><strong>5. Quel protocole permet le transfert de fichier ?</strong></p>
+    <label class="option"><input type="radio" name="q5" value="a" required>HTTP</label>
+    <label class="option"><input type="radio" name="q5" value="b" required>FTP</label>
+    <label class="option"><input type="radio" name="q5" value="c" required>SMPT</label>
+</div>
+<div class="question">
+    <p><strong>6. Si document.getElementById("cmdp") renvoie null, que se produit-il si l'on tente de lire .value ?</strong></p>
+    <label class="option"><input type="radio" name="q6" value="a"> Le navigateur retourne une chaîne vide sans message</label>
+    <label class="option"><input type="radio" name="q6" value="b"> Une erreur d'exécution se produit car on tente d'accéder à une propriété sur null</label>
+    <label class="option"><input type="radio" name="q6" value="c"> Le formulaire est envoyé automatiquement</label>
+</div>
+
+<div class="question">
+    <p><strong>7. Quelle propriété CSS permet d'aligner un bouton à droite dans un conteneur flex horizontal ?</strong></p>
+    <label class="option"><input type="radio" name="q7" value="a"> justify-content: flex-end;</label>
+    <label class="option"><input type="radio" name="q7" value="b"> align-items: flex-end;</label>
+    <label class="option"><input type="radio" name="q7" value="c"> float: center;</label>
+</div>
+
+<div class="question">
+    <p><strong>8. Quelle précaution évite qu'un utilisateur déconnecté ou non connecté garde accès à la page du QCM ?</strong></p>
+    <label class="option"><input type="radio" name="q8" value="a"> Masquer le bouton de connexion avec du CSS</label>
+    <label class="option"><input type="radio" name="q8" value="b"> Vérifier la session au chargement de la page et vider la session puis rediriger au clic sur déconnexion</label>
+    <label class="option"><input type="radio" name="q8" value="c"> Renommer le fichier qcm.html après chaque visite</label>
+</div>
+
+<div class="question">
+    <p><strong>9. Pourquoi utilise-t-on JSON.stringify() avant d'enregistrer un tableau d'utilisateurs dans localStorage ?</strong></p>
+    <label class="option"><input type="radio" name="q9" value="a"> Parce que localStorage stocke des chaînes de caractères et que la conversion préserve la structure des données</label>
+    <label class="option"><input type="radio" name="q9" value="b"> Parce que JSON.stringify() chiffre automatiquement les mots de passe</label>
+    <label class="option"><input type="radio" name="q9" value="c"> Parce que cela supprime les doublons sans condition</label>
+</div>
+
+<div class="question">
+    <p><strong>10. Pourquoi vérifier si document.querySelector('input[name="q10"]:checked') est null avant de lire .value ?</strong></p>
+    <label class="option"><input type="radio" name="q10" value="a"> Parce qu'aucun bouton radio n'est coché si l'utilisateur n'a pas répondu, ce qui ferait planter la lecture de .value</label>
+    <label class="option"><input type="radio" name="q10" value="b"> Parce que querySelector ne fonctionne qu'avec les cases à cocher désactivées</label>
+    <label class="option"><input type="radio" name="q10" value="c"> Parce que cela calcule automatiquement la note sur 20</label>
+</div>
+
+    <!-- HTML (1 à 8) -->
+    <div class="question">
+        <p><strong>11. Quel attribut d'une balise &lt;label&gt; associe explicitement l'étiquette à un champ &lt;input id="email"&gt; ?</strong></p>
+        <label class="option"><input type="radio" name="q11" value="a"> for="email"</label>
+        <label class="option"><input type="radio" name="q11" value="b"> target="email"</label>
+        <label class="option"><input type="radio" name="q11" value="c"> href="email"</label>
+    </div>
+
+    <div class="question">
+        <p><strong>12. Quel rôle joue l'attribut required sur un champ &lt;input type="text" required&gt; ?</strong></p>
+        <label class="option"><input type="radio" name="q12" value="a"> Il efface automatiquement le champ après 5 secondes</label>
+        <label class="option"><input type="radio" name="q12" value="b"> Il bloque la soumission si le champ est vide</label>
+        <label class="option"><input type="radio" name="q12" value="c"> Il chiffre la saisie en base64</label>
+    </div>
+
+    <div class="question">
+        <p><strong>13. Quelle est la différence principale entre un attribut id et une classe class en HTML ?</strong></p>
+        <label class="option"><input type="radio" name="q13" value="a"> L'id est censé être unique sur la page, tandis que la class peut être partagée</label>
+        <label class="option"><input type="radio" name="q13" value="b"> La class ne fonctionne que sur les images</label>
+        <label class="option"><input type="radio" name="q13" value="c"> L'id supprime l'élément lors du chargement</label>
+    </div>
+
+    <div class="question">
+        <p><strong>14. Quelles balises HTML regroupent visuellement des champs liés dans un formulaire avec un titre ?</strong></p>
+        <label class="option"><input type="radio" name="q14" value="a"> &lt;article&gt; avec &lt;footer&gt;</label>
+        <label class="option"><input type="radio" name="q14" value="b"> &lt;fieldset&gt; avec &lt;legend&gt;</label>
+        <label class="option"><input type="radio" name="q14" value="c"> &lt;table&gt; avec &lt;caption&gt;</label>
+    </div>
+
+    <div class="question">
+        <p><strong>15. Quel est l'intérêt de l'attribut defer sur &lt;script src="script.js" defer&gt;&lt;/script&gt; dans &lt;head&gt; ?</strong></p>
+        <label class="option"><input type="radio" name="q15" value="a"> Il télécharge le script en parallèle et l'exécute après l'analyse du HTML</label>
+        <label class="option"><input type="radio" name="q15" value="b"> Il désactive JavaScript sur mobile</label>
+        <label class="option"><input type="radio" name="q15" value="c"> Il empêche le navigateur de charger le fichier CSS</label>
+    </div>
+
+    <div class="question">
+        <p><strong>16. Que provoque l'attribut booléen hidden sur une &lt;div&gt; ?</strong></p>
+        <label class="option"><input type="radio" name="q16" value="a"> Il agrandit la police du texte</label>
+        <label class="option"><input type="radio" name="q16" value="b"> Il masque l'élément car il n'est pas encore actif ou pertinent</label>
+        <label class="option"><input type="radio" name="q16" value="c"> Il envoie le contenu vers localStorage</label>
+    </div>
+
+    <div class="question">
+        <p><strong>17. À quoi sert l'attribut readonly sur un champ &lt;input type="text" value="5000 XOF" readonly&gt; ?</strong></p>
+        <label class="option"><input type="radio" name="q17" value="a"> L'utilisateur peut lire et copier la valeur sans pouvoir la modifier</label>
+        <label class="option"><input type="radio" name="q17" value="b"> Le champ n'est jamais envoyé dans le DOM</label>
+        <label class="option"><input type="radio" name="q17" value="c"> Le texte devient invisible à l'écran</label>
+    </div>
+
+    <div class="question">
+        <p><strong>18. Quel est le rôle de la balise &lt;meta charset="UTF-8"&gt; dans &lt;head&gt; ?</strong></p>
+        <label class="option"><input type="radio" name="q18" value="a"> Définir l'encodage des caractères pour afficher correctement accents et symboles</label>
+        <label class="option"><input type="radio" name="q18" value="b"> Créer un lien vers une feuille de style externe</label>
+        <label class="option"><input type="radio" name="q18" value="c"> Rediriger automatiquement vers connexion.html</label>
+    </div>
+
+    <!-- CSS (9 à 15) -->
+    <div class="question">
+        <p><strong>19. Quelle propriété CSS crée un espace extérieur autour d'un élément ?</strong></p>
+        <label class="option"><input type="radio" name="q19" value="a"> margin</label>
+        <label class="option"><input type="radio" name="q19" value="b"> padding</label>
+        <label class="option"><input type="radio" name="q19" value="c"> color</label>
+    </div>
+
+    <div class="question">
+        <p><strong>10. Avec box-sizing: border-box;, quelle est la largeur totale d'un bloc si width: 300px; et padding: 20px; ?</strong></p>
+        <label class="option"><input type="radio" name="q20" value="a"> 340px au total</label>
+        <label class="option"><input type="radio" name="q20" value="b"> 300px au total, le padding étant inclus</label>
+        <label class="option"><input type="radio" name="q20" value="c"> 260px au total</label>
+    </div>
+
+    <div class="question">
+        <p><strong>21. Dans un conteneur display: flex; flex-direction: row;, quelle propriété aligne les enfants à droite ?</strong></p>
+        <label class="option"><input type="radio" name="q21" value="a"> justify-content: flex-end;</label>
+        <label class="option"><input type="radio" name="q21" value="b"> align-content: stretch;</label>
+        <label class="option"><input type="radio" name="q21" value="c"> text-align: justify;</label>
+    </div>
+
+    <div class="question">
+        <p><strong>22. Quel sélecteur CSS cible un bouton lorsque le curseur passe dessus ?</strong></p>
+        <label class="option"><input type="radio" name="q22" value="a"> button:hover</label>
+        <label class="option"><input type="radio" name="q22" value="b"> button:first-letter</label>
+        <label class="option"><input type="radio" name="q22" value="c"> button::before</label>
+    </div>
+
+    <div class="question">
+        <p><strong>23. Quel sélecteur CSS a la plus forte spécificité parmi les suivants ?</strong></p>
+        <label class="option"><input type="radio" name="q23" value="a"> p</label>
+        <label class="option"><input type="radio" name="q23" value="b"> .bouton</label>
+        <label class="option"><input type="radio" name="q23" value="c"> #boutonValider</label>
+    </div>
+
+    <div class="question">
+        <p><strong>24. Quelle propriété CSS affiche une main pointée au survol d'un bouton ?</strong></p>
+        <label class="option"><input type="radio" name="q24" value="a"> cursor: pointer;</label>
+        <label class="option"><input type="radio" name="q24" value="b"> position: fixed;</label>
+        <label class="option"><input type="radio" name="q24" value="c"> overflow: hidden;</label>
+    </div>
+
+    <div class="question">
+        <p><strong>25. Quelle différence sépare visibility: hidden; de display: none; en CSS ?</strong></p>
+        <label class="option"><input type="radio" name="q25" value="a"> visibility: hidden conserve l'espace occupé, tandis que display: none retire l'élément du flux</label>
+        <label class="option"><input type="radio" name="q25" value="b"> display: none garde l'espace mais rend le texte transparent</label>
+        <label class="option"><input type="radio" name="q25" value="c"> Il n'y a aucune différence visuelle</label>
+    </div>
+
+    <!-- JavaScript (16 à 25) -->
+    <div class="question">
+        <p><strong>26. Quelle méthode JavaScript récupère un élément HTML à partir de son attribut id ?</strong></p>
+        <label class="option"><input type="radio" name="q26" value="a"> document.getElementById("identifiant")</label>
+        <label class="option"><input type="radio" name="q26" value="b"> document.getElementsByTag("identifiant")</label>
+        <label class="option"><input type="radio" name="q26" value="c"> window.findById("identifiant")</label>
+    </div>
+
+    <div class="question">
+        <p><strong>27. Pourquoi appelle-t-on event.preventDefault() lors d'un événement submit ?</strong></p>
+        <label class="option"><input type="radio" name="q27" value="a"> Pour bloquer l'envoi classique et le rechargement de la page afin de traiter en JS</label>
+        <label class="option"><input type="radio" name="q27" value="b"> Pour fermer l'onglet du navigateur</label>
+        <label class="option"><input type="radio" name="q27" value="c"> Pour supprimer les variables globales</label>
+    </div>
+
+    <div class="question">
+        <p><strong>28. Quelle différence distingue localStorage de sessionStorage ?</strong></p>
+        <label class="option"><input type="radio" name="q28" value="a"> localStorage persiste après fermeture de l'onglet, sessionStorage s'efface à la fin de la session de l'onglet</label>
+        <label class="option"><input type="radio" name="q28" value="b"> sessionStorage est partagé entre tous les domaines</label>
+        <label class="option"><input type="radio" name="q28" value="c"> localStorage s'efface à chaque rafraîchissement de page</label>
+    </div>
+
+    <div class="question">
+        <p><strong>29. Quelle méthode convertit une chaîne JSON en objet ou tableau JavaScript ?</strong></p>
+        <label class="option"><input type="radio" name="q29" value="a"> JSON.parse()</label>
+        <label class="option"><input type="radio" name="q29" value="b"> JSON.stringify()</label>
+        <label class="option"><input type="radio" name="q29" value="c"> Array.isArray()</label>
+    </div>
+
+    <div class="question">
+        <p><strong>30. Quel opérateur vérifie l'égalité stricte de valeur ET de type en JavaScript ?</strong></p>
+        <label class="option"><input type="radio" name="q30" value="a"> =</label>
+        <label class="option"><input type="radio" name="q30" value="b"> ===</label>
+        <label class="option"><input type="radio" name="q30" value="c"> !=</label>
+    </div>
+
+    <div class="question">
+        <p><strong>31. Quelle méthode de tableau renvoie le premier élément qui satisfait une condition, ou undefined sinon ?</strong></p>
+        <label class="option"><input type="radio" name="q31" value="a"> find()</label>
+        <label class="option"><input type="radio" name="q31" value="b"> push()</label>
+        <label class="option"><input type="radio" name="q31" value="c"> join()</label>
+    </div>
+
+    <div class="question">
+        <p><strong>32. Quelle méthode de tableau renvoie true si au moins un élément vérifie une condition ?</strong></p>
+        <label class="option"><input type="radio" name="q32" value="a"> pop()</label>
+        <label class="option"><input type="radio" name="q32" value="b"> some()</label>
+        <label class="option"><input type="radio" name="q32" value="c"> slice()</label>
+    </div>
+
+    <div class="question">
+        <p><strong>33. Que renvoie document.querySelector('input[name="q1"]:checked') si aucune case n'est cochée ?</strong></p>
+        <label class="option"><input type="radio" name="q33" value="a"> null</label>
+        <label class="option"><input type="radio" name="q33" value="b"> 0</label>
+        <label class="option"><input type="radio" name="q33" value="c"> true</label>
+    </div>
+
+    <div class="question">
+        <p><strong>34. Quelle propriété modifie le texte brut d'un élément sans interpréter de balises HTML ?</strong></p>
+        <label class="option"><input type="radio" name="q34" value="a"> textContent</label>
+        <label class="option"><input type="radio" name="q34" value="b"> action</label>
+        <label class="option"><input type="radio" name="q34" value="c"> placeholder</label>
+    </div>
+
+    <div class="question">
+        <p><strong>35. Pourquoi un site 100 % statique ne peut-il pas cacher une clé secrète de paiement côté client ?</strong></p>
+        <label class="option"><input type="radio" name="q35" value="a"> Tout le code envoyé au navigateur est accessible à l'utilisateur qui peut l'inspecter</label>
+        <label class="option"><input type="radio" name="q35" value="b"> Les variables JavaScript sont interdites dans les fichiers externes</label>
+        <label class="option"><input type="radio" name="q35" value="c"> Le navigateur supprime automatiquement les chaînes de plus de 8 caractères</label>
+    </div>
+
+    <!-- Questions basées sur des codes (26 à 42) -->
+    <div class="question">
+        <p><strong>36. Que s'affiche-t-il dans la console ? let x = "5"; let y = 3; console.log(x + y);</strong></p>
+        <label class="option"><input type="radio" name="q36" value="a"> 8</label>
+        <label class="option"><input type="radio" name="q36" value="b"> "53"</label>
+        <label class="option"><input type="radio" name="q36" value="c"> NaN</label>
+    </div>
+
+    <div class="question">
+        <p><strong>37. Que produit ce code ? const notes = [12, 16, 14]; console.log(notes.length);</strong></p>
+        <label class="option"><input type="radio" name="q37" value="a"> 2</label>
+        <label class="option"><input type="radio" name="q37" value="b"> 3</label>
+        <label class="option"><input type="radio" name="q37" value="c"> 42</label>
+    </div>
+
+    <div class="question">
+        <p><strong>38. Que fait ce code ? sessionStorage.setItem("prenom", "Amina"); sessionStorage.clear(); console.log(sessionStorage.getItem("prenom"));</strong></p>
+        <label class="option"><input type="radio" name="q38" value="a"> "Amina"</label>
+        <label class="option"><input type="radio" name="q38" value="b"> null</label>
+        <label class="option"><input type="radio" name="q38" value="c"> undefined</label>
+    </div>
+
+    <div class="question">
+        <p><strong>39. Que se passe-t-il si aucun élément n'a l'id "btnValider" ? document.getElementById("btnValider").addEventListener("click", fn);</strong></p>
+        <label class="option"><input type="radio" name="q39" value="a"> Une TypeError survient car addEventListener est appelé sur null</label>
+        <label class="option"><input type="radio" name="q39" value="b"> Le navigateur crée automatiquement le bouton</label>
+        <label class="option"><input type="radio" name="q39" value="c"> La page se recharge toutes les secondes</label>
+    </div>
+
+    <div class="question">
+        <p><strong>40. Que va afficher ce code ? let mdp1 = "1234"; let mdp2 = "1234"; console.log(mdp1 !== mdp2);</strong></p>
+        <label class="option"><input type="radio" name="q40" value="a"> true</label>
+        <label class="option"><input type="radio" name="q40" value="b"> false</label>
+        <label class="option"><input type="radio" name="q40" value="c"> "1234"</label>
+    </div>
+
+    <div class="question">
+        <p><strong>41. Quelle est la valeur affichée ? let score = 4; let note = (score / 5) * 20; console.log(note);</strong></p>
+        <label class="option"><input type="radio" name="q41" value="a"> 16</label>
+        <label class="option"><input type="radio" name="q41" value="b"> 80</label>
+        <label class="option"><input type="radio" name="q41" value="c"> 4</label>
+    </div>
+
+    <div class="question">
+        <p><strong>42. Que fait ce bloc ? const zone = document.getElementById("resultat"); zone.hidden = false;</strong></p>
+        <label class="option"><input type="radio" name="q42" value="a"> Il rend l'élément visible en retirant l'effet de masquage de hidden</label>
+        <label class="option"><input type="radio" name="q42" value="b"> Il supprime le fichier HTML</label>
+        <label class="option"><input type="radio" name="q42" value="c"> Il verrouille le clavier</label>
+    </div>
+
+    <div class="question">
+        <p><strong>43. Que va afficher ce code ? const users = [{ email: "a@test.com" }, { email: "b@test.com" }]; console.log(users.some(u =&gt; u.email === "b@test.com"));</strong></p>
+        <label class="option"><input type="radio" name="q43" value="a"> true</label>
+        <label class="option"><input type="radio" name="q43" value="b"> false</label>
+        <label class="option"><input type="radio" name="q43" value="c"> -1</label>
+    </div>
+
+    <div class="question">
+        <p><strong>44. Quel défaut présente ce code ? &lt;div class="=Question"&gt;&lt;p&gt;Titre&lt;/p&gt;&lt;/div&gt;</strong></p>
+        <label class="option"><input type="radio" name="q44" value="a"> La classe commence par un signe égal parasite (=Question) qui gêne le ciblage</label>
+        <label class="option"><input type="radio" name="q44" value="b"> La balise &lt;p&gt; est interdite dans une &lt;div&gt;</label>
+        <label class="option"><input type="radio" name="q44" value="c"> Il manque l'attribut type="submit"</label>
+    </div>
+
+    <div class="question">
+        <p><strong>45. Que fait cette boucle ? for (let i = 1; i &lt;= 3; i++) { console.log("q" + i); }</strong></p>
+        <label class="option"><input type="radio" name="q45" value="a"> Elle affiche successivement "q1", "q2" puis "q3"</label>
+        <label class="option"><input type="radio" name="q45" value="b"> Elle affiche uniquement "q3"</label>
+        <label class="option"><input type="radio" name="q45" value="c"> Elle crée 3 fichiers CSS</label>
+    </div>
+
+    <div class="question">
+        <p><strong>46. Que réalise ce code ? const data = JSON.parse('["a","b"]'); console.log(data[1]);</strong></p>
+        <label class="option"><input type="radio" name="q46" value="a"> "a"</label>
+        <label class="option"><input type="radio" name="q46" value="b"> "b"</label>
+        <label class="option"><input type="radio" name="q46" value="c"> undefined</label>
+    </div>
+
+    <div class="question">
+        <p><strong>47. Quel alignement applique ce CSS ? .barre { display: flex; justify-content: space-between; }</strong></p>
+        <label class="option"><input type="radio" name="q47" value="a"> Répartit les éléments sur la ligne avec le premier au début et le dernier à la fin</label>
+        <label class="option"><input type="radio" name="q47" value="b"> Empile les éléments à la verticale en masquant le premier</label>
+        <label class="option"><input type="radio" name="q47" value="c"> Centre le texte en italique</label>
+    </div>
+
+    <div class="question">
+        <p><strong>48. Que fait cette ligne ? formulaireQCM.querySelectorAll("input").forEach(inp =&gt; inp.disabled = true);</strong></p>
+        <label class="option"><input type="radio" name="q48" value="a"> Elle désactive tous les champs input pour empêcher de modifier les réponses</label>
+        <label class="option"><input type="radio" name="q48" value="b"> Elle efface toutes les réponses cochées</label>
+        <label class="option"><input type="radio" name="q48" value="c"> Elle envoie les réponses par e-mail</label>
+    </div>
+
+    <div class="question">
+        <p><strong>49. Que va afficher ce code ? let prenom = null; console.log(prenom || "Invité");</strong></p>
+        <label class="option"><input type="radio" name="q49" value="a"> null</label>
+        <label class="option"><input type="radio" name="q49" value="b"> "Invité"</label>
+        <label class="option"><input type="radio" name="q49" value="c"> false</label>
+    </div>
+
+    <div class="question">
+        <p><strong>50. Quel est le résultat de ce code ? const choix = document.querySelector('input[name="q2"]:checked'); if (!choix) { console.log("Vide"); }</strong></p>
+        <label class="option"><input type="radio" name="q50" value="a"> Il affiche "Vide" si aucune réponse n'est cochée pour q2</label>
+        <label class="option"><input type="radio" name="q50" value="b"> Il coche automatiquement l'option a</label>
+        <label class="option"><input type="radio" name="q50" value="c"> Il supprime la question q2</label>
+    </div>
+
+    <div class="question">
+        <p><strong>51. Que fait ce code lors de la déconnexion ? sessionStorage.clear(); window.location.href = "connexion.html";</strong></p>
+        <label class="option"><input type="radio" name="q51" value="a"> Il vide les données de session en cours puis redirige vers connexion.html</label>
+        <label class="option"><input type="radio" name="q51" value="b"> Il efface le fichier connexion.html</label>
+        <label class="option"><input type="radio" name="q51" value="c"> Il affiche une boîte d'impression</label>
+    </div>
+
+    <div class="question">
+        <p><strong>52. Pourquoi ce code redirige-t-il ? if (!sessionStorage.getItem("prenom")) { window.location.href = "connexion.html"; }</strong></p>
+        <label class="option"><input type="radio" name="q52" value="a"> Parce qu'aucun prénom n'est présent dans sessionStorage, signalant l'absence de session active</label>
+        <label class="option"><input type="radio" name="q52" value="b"> Parce que le mot de passe dépasse 8 caractères</label>
+        <label class="option"><input type="radio" name="q52" value="c"> Parce que localStorage est vide</label>
+    </div>
+
+<button type="submit">
+    Corriger mes reponses
+</button>
+</fieldset>
+</form>
+<div id="resultat" hidden></div>
+</main>
+<footer>
+    <p>Site QCM-Informatique</p>
+</footer>
+</body>
+</html>
