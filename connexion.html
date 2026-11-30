@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Connexion - Site QCM</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="connexion.js" defer></script>
+</head>
+<body>
+    <fieldset>
+        <legend><span style="color: blue;">Connexion</span></legend>
+        <form id="formConnexion">
+            <label for="email">Email :</label>
+            <input type="email" id="email" required />
+            <br><br>
+            <label for="mdp">Mot de passe :</label>
+            <input type="password" id="mdp" required />
+            <br><br>
+            <button type="submit">Se connecter</button>
+            <div id="messageErreur" style="margin-top: 15px; color: red;"></div>
+            <div id="messageConnectRéussie" style="margin-top: 15px; font-weight: bold;"></div>
+        </form>
+    </fieldset>
+</body>
+</html>
