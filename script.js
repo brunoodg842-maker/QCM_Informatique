@@ -165,6 +165,7 @@ if (formulaireQCM) {
 
         const totalQuestions = Object.keys(bonnesReponses).length;
         let score = 0;
+        let traites = 0;
         let correction = "";
 
         for (let i = 1; i <= totalQuestions; i++) {
@@ -172,16 +173,16 @@ if (formulaireQCM) {
             const choix = document.querySelector('input[name="' + question + '"]:checked');
 
             if (!choix) {
-                alert("Veuillez répondre à la question " + i + " avant de valider.");
-                return;
-            }
-
-            const reponse = choix.value;
-            if (reponse === bonnesReponses[question]) {
-                score++;
-                correction += "<p class='correct'>Question " + i + " : Bonne réponse !</p>";
+                correction += "<p class='non-traite'>Question " + i + " : Non traitée (0 pt)</p>";
             } else {
-                correction += "<p class='incorrect'>Question " + i + " : Mauvaise réponse !</p>";
+                traites++;
+                const reponse = choix.value;
+                if (reponse === bonnesReponses[question]) {
+                    score++;
+                    correction += "<p class='correct'>Question " + i + " : Bonne réponse !</p>";
+                } else {
+                    correction += "<p class='incorrect'>Question " + i + " : Mauvaise réponse !</p>";
+                }
             }
             correction += "<p>" + (explication[i - 1] || "") + "</p>";
         }
