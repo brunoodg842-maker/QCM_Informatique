@@ -127,3 +127,34 @@ footer {
     border: 0;
     display: block;
 }
+
+/* Couleurs spécifiques à publicite.html */
+body.page-pub {
+    background-color: #0f172a;
+    /* Fond de la page (bleu nuit) */
+    color: #f8fafc;
+    /* Couleur du texte (blanc cassé) */
+}
+
+body.page-pub .carte {
+    background-color: #1e293b;
+    /* Fond des cartes */
+    color: #f8fafc;
+    border: 1px solid #287ef6;
+}
+
+body.page-pub h1,
+body.page-pub h2 {
+    color: hsl(0, 0%, 100%);
+    /* Couleur des titres (bleu clair) */
+}
+
+body.page-pub .btn-pub {
+    background-color: #1d1f23;
+    /* Couleur du bouton principal */
+    color: #10d55f;
+}
+
+body.page-pub .btn-pub:hover {
+    background-color: hsl(258, 66%, 48%);
+}

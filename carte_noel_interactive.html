@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carte de Noël surprise</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;background:radial-gradient(circle at top,#244c7a,#07152f 70%);font-family:Arial,sans-serif;color:#fff;overflow-x:hidden}
+.card{width:min(440px,100%);text-align:center}.hint{color:#ffe6a3;margin:0 0 18px}.scene{perspective:1000px;min-height:440px;position:relative;display:grid;place-items:center}
+.gift{width:100%;min-height:350px;border:3px solid #f6ce6a;border-radius:24px;background:linear-gradient(145deg,#d9273e,#8e1028);box-shadow:0 18px 45px #0008;padding:30px 20px;cursor:pointer;position:relative;transition:transform .5s;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.gift:before{content:"";position:absolute;inset:0 44%;background:#f5c75b;opacity:.95}.gift:after{content:"";position:absolute;left:0;right:0;top:46%;height:24px;background:#f5c75b}.gift>*{position:relative;z-index:1}.bow{font-size:65px;filter:drop-shadow(0 4px 3px #6b0915)}.label{background:#fff4d7;color:#9c1730;padding:18px 20px;border-radius:14px;font-family:Georgia,serif;font-weight:bold;font-size:30px;box-shadow:0 5px 15px #4c0714}.invite{font-size:22px;font-weight:bold;color:#fff5c8;text-shadow:0 2px 4px #5b0715}.tap{background:#fff;color:#a10e2a;padding:12px 22px;border-radius:30px;font-weight:bold;box-shadow:0 4px 0 #e6bd64}.inside{display:none;background:linear-gradient(145deg,#fff4d7,#ffe5a3);color:#18345d;border:5px solid #e9bd56;border-radius:24px;padding:30px 22px;box-shadow:0 18px 45px #0008;animation:pop .7s ease both}.inside h1{color:#bd2038;font-family:Georgia,serif;font-size:36px;margin:0 0 14px}.inside p{font-size:19px;line-height:1.5}.stickers{font-size:35px;line-height:1.8}.inside .wish{color:#207343;font-weight:bold}.close{margin-top:14px;border:0;border-radius:25px;padding:12px 20px;background:#173b70;color:#fff;font-weight:bold;cursor:pointer}.opened .gift{display:none}.opened .inside{display:block}@keyframes pop{from{opacity:0;transform:scale(.75) rotate(-4deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+.snow{position:fixed;top:-20px;color:#fff;animation:fall linear infinite;pointer-events:none}@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+</style></head><body>
+<div class="card" id="card"><p class="hint">✨ Une surprise de Noël vous attend… ✨</p><div class="scene">
+<button class="gift" id="open" aria-label="Ouvrir la carte de Noël"><span class="bow">🎀</span><span class="label">Joyeux Noël 🎄</span><span class="invite">Vous êtes tous invités ! ❤️</span><span class="tap">👆 Tapez ici pour ouvrir</span><span class="bow">🎁</span></button>
+<div class="inside"><div class="stickers">🎅 🎄 🎁 ✨ ❄️</div><h1>Joyeux Noël !</h1><p><b>Chers amis, chères familles,</b></p><p>Vous êtes tous chaleureusement invités à partager ensemble la magie de Noël !</p><p class="wish">Que cette fête vous apporte joie, paix, amour et bonheur.</p><div class="stickers">🥳 🎊 ❤️ 🥂 ⭐</div><h2 style="color:#bd2038">Bonnes fêtes à toutes et à tous !</h2><button class="close" id="close">Refermer le cadeau 🎁</button></div>
+</div></div>
+<script>
+const card=document.getElementById('card');document.getElementById('open').addEventListener('click',()=>card.classList.add('opened'));document.getElementById('close').addEventListener('click',()=>card.classList.remove('opened'));
+for(let i=0;i<24;i++){const s=document.createElement('span');s.className='snow';s.textContent=Math.random()>.5?'❄':'✦';s.style.left=Math.random()*100+'vw';s.style.animationDuration=(5+Math.random()*8)+'s';s.style.animationDelay=(-Math.random()*10)+'s';s.style.fontSize=(10+Math.random()*18)+'px';document.body.appendChild(s)}
+</script></body></html>

@@ -1123,6 +1123,20 @@ if (bienvenue && prenomConnecte) {
     bienvenue.textContent = "Bienvenue " + prenomConnecte;
 }
 
+const btnPublicite = document.getElementById("btnPublicite");
+if (btnPublicite) {
+    btnPublicite.addEventListener("click", () => {
+        window.location.href = "publicite.html";
+    });
+}
+
+const btncarte = document.getElementById("btncarte");
+if (btncarte) {
+    btncarte.addEventListener("click", () => {
+        window.location.href = "carte_noel_interactive.html";
+    });
+}
+
 // --- 4. NAVIGATION, GÉNÉRATION & CORRECTION PARTIELLE ---
 let selectionActuelle = { mode: null, niveau: null, module: null, sousModule: null };
 let questionsGenerees = [];
