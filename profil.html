@@ -1,19 +1,33 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <title>Mon Compte - Site QCM</title>
     <link rel="stylesheet" href="style.css">
     <style>
-        fieldset { border: 2px solid blue; padding: 20px; max-width: 400px; margin: 50px auto; }
-        .info-group { margin-bottom: 15px; font-size: 16px; }
-        .info-group strong { color: blue; }
+        fieldset {
+            border: 2px solid #00eeff;
+            padding: 20px;
+            max-width: 400px;
+            margin: 50px auto;
+        }
+
+        .info-group {
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        .info-group strong {
+            color: rgb(14, 203, 71);
+        }
     </style>
 </head>
+
 <body>
     <fieldset>
-        <legend><span style="color: blue;">Mon Profil</span></legend>
-        
+        <legend><span style="color: rgb(32, 195, 48);">Mon Profil</span></legend>
+
         <div class="info-group">
             <p><strong>Nom :</strong> <span id="profilNom">-</span></p>
         </div>
@@ -26,14 +40,16 @@
 
         <br>
         <div style="text-align: right;">
-            <a href="qcm.html" style="background-color: blue; color: white; padding: 8px 15px; text-decoration: none; border-radius: 4px;">Retour au QCM</a>
+            <a href="qcm.html"
+                style="background-color: blue; color: white; padding: 8px 15px; text-decoration: none; border-radius: 4px;">Retour
+                au QCM</a>
         </div>
         <div class="info-group">
-    <p><strong>Mode de paiement :</strong> OPT</p>
-</div>
-<div class="info-group">
-    <p><strong>N° Compte/Téléphone OPT :</strong> <span id="profilOpt">-</span></p>
-</div>
+            <p><strong>Mode de paiement :</strong> OPT</p>
+        </div>
+        <div class="info-group">
+            <p><strong>N° Compte/Téléphone OPT :</strong> <span id="profilOpt">-</span></p>
+        </div>
     </fieldset>
 
     <script>
@@ -54,4 +70,5 @@
         }
     </script>
 </body>
+
 </html>
