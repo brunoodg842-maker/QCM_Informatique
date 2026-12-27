@@ -1054,12 +1054,23 @@ if (formulaire) {
             return;
         }
 
-        const utilisateurs = JSON.parse(localStorage.getItem("utilisateurs")) || [];
-        if (utilisateurs.some(u => u.email === email)) {
+        let utilisateurs = [];
+        try {
+            const brut = localStorage.getItem("utilisateurs");
+            const parsed = brut ? JSON.parse(brut) : [];
+            utilisateurs = Array.isArray(parsed) ? parsed : [];
+        } catch (err) {
+            console.warn("Clé utilisateurs corrompue, réinitialisation :", err);
+            utilisateurs = [];
+        }
+
+        if (utilisateurs.some((u) => u && u.email === email)) {
             alert("Cet email est déjà utilisé pour un compte !");
             return;
         }
 
+        utilisateurs.push({ nom, prenom, email, password, numeroOpt });
+        localStorage.setItem("utilisateurs", JSON.stringify(utilisateurs));
         utilisateurs.push({ nom, prenom, email, password, numeroOpt });
         localStorage.setItem("utilisateurs", JSON.stringify(utilisateurs));
 
