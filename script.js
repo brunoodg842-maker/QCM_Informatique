@@ -1136,6 +1136,49 @@ if (btncarte) {
         window.location.href = "carte_noel_interactive.html";
     });
 }
+document.addEventListener("DOMContentLoaded", () => {
+    const form = document.getElementById("formInscription"); // adaptez l'id si besoin
+    if (!form) return;
+
+    form.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const nom = document.getElementById("nom")?.value.trim() || "";
+        const email = document.getElementById("email")?.value.trim().toLowerCase() || "";
+        const motDePasse = document.getElementById("mdp")?.value || "";
+
+        if (!nom || !email || !motDePasse) {
+            alert("Veuillez remplir tous les champs.");
+            return;
+        }
+
+        let utilisateurs = [];
+        try {
+            const brut = localStorage.getItem("utilisateurs");
+            const parsed = brut ? JSON.parse(brut) : [];
+            utilisateurs = Array.isArray(parsed) ? parsed : [];
+        } catch (err) {
+            console.error("Erreur lecture localStorage :", err);
+            utilisateurs = [];
+        }
+
+        const existeDeja = utilisateurs.some((u) => u.email === email);
+        if (existeDeja) {
+            alert("Cet email est déjà enregistré.");
+            return;
+        }
+
+        utilisateurs.push({ nom, email, motDePasse });
+
+        try {
+            localStorage.setItem("utilisateurs", JSON.stringify(utilisateurs));
+            alert("Compte enregistré !");
+        } catch (err) {
+            console.error("Erreur écriture localStorage :", err);
+            alert("Impossible d'enregistrer dans le stockage local.");
+        }
+    });
+});
 
 // --- 4. NAVIGATION, GÉNÉRATION & CORRECTION PARTIELLE ---
 let selectionActuelle = { mode: null, niveau: null, module: null, sousModule: null };
