@@ -1391,6 +1391,9 @@ document.querySelectorAll(".btn-module").forEach(btn => {
     });
 });
 
+
+document.addEventListener("DOMContentLoaded", afficherQcmApercu);
+
 document.querySelectorAll(".btn-cours").forEach(btn => {
     btn.addEventListener("click", () => {
         selectionActuelle.module = btn.dataset.module;
