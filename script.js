@@ -1391,7 +1391,12 @@ document.querySelectorAll(".btn-module").forEach(btn => {
     });
 });
 
-document.addEventListener("DOMContentLoaded", afficherQcmApercu);
+
+document.addEventListener("DOMContentLoaded", () => {
+    if (typeof afficherQcmApercu === "function") {
+        afficherQcmApercu();
+    }
+});
 
 document.querySelectorAll(".btn-cours").forEach(btn => {
     btn.addEventListener("click", () => {
